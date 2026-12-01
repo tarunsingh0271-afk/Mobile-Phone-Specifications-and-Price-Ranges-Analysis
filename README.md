@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MobileScope – Smartphone Specifications & Price Analysis
 
 MobileScope is a full-stack web application built for exploring, comparing, and analyzing smartphones across technical specifications, brands, and Indian Rupee (₹) price brackets.
@@ -92,3 +93,6 @@ MobileScope is a full-stack web application built for exploring, comparing, and 
 ## Demonstration Data Note
 
 All smartphone specifications and INR (₹) pricing entries in `data/smartphones.json` are sample demonstration data created for educational and analytical evaluation and do not represent verified live retail pricing.
+=======
+# Mobile-Phone-Specifications-and-Price-Ranges-Analysis
+>>>>>>> 703eaaaa2156bb45964fa5e5185434155d9d862d
