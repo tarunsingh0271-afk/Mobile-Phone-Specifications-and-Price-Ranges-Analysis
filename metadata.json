@@ -1,0 +1,8 @@
+{
+  "name": "MobileScope",
+  "description": "MobileScope – Smartphone Specifications & Price Analysis dashboard for exploring, comparing, and analyzing smartphone specs and price brackets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
